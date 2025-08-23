@@ -1,39 +1,44 @@
-# PERSONAL PORTFOLIO
+# Personal Portfolio
 
-A modern and responsive portfolio website built with Next.js 
-Showcases my skills, projects, and ways to connect with me.
-<br/>
-**Live Demo:** https://portfolio-chi-nine-73.vercel.app/
-<br/><br/>
-**PREVIEW**
-![HomePage](./public/home_ss.png)
+A modern and responsive **portfolio website** built with **Next.js** & **Tailwind CSS**.  
+Showcases my skills, projects, and ways to connect with me.  
 
-<br/>
-**TECH STACK** <br/>
-Frontend: Next.js, Tailwind CSS <br/>
-Hosting: Vercel
-<br/><br/>
+👉 **[Live Demo](https://portfolio-chi-nine-73.vercel.app/)**  
 
-**Getting Started** <br/>
+---
 
-Clone repository: <br/>
+## 📸 Preview  
+
+![HomePage](./public/home_ss.png)  
+
+---
+
+## 🛠 Tech Stack  
+
+- **Frontend:** [Next.js](https://nextjs.org/) | [Tailwind CSS](https://tailwindcss.com/)  
+- **Hosting:** [Vercel](https://vercel.com/)  
+
+---
+
+## ⚡ Getting Started  
+
+Clone the repository and run locally:
+
+```bash
+# Clone repository
 git clone https://github.com/your-username/your-repo-name.git
-<br/>
-Go inside project: <br/>
+
+# Go inside project
 cd your-repo-name
-<br/>
-Install dependencies: <br/>
+
+# Install dependencies
 npm install
-<br/>
-Run development server: <br/>
+
+# Run development server
 npm run dev
+```
 
-<br/><br/>
-**Future Improvements** <br/>
-Add blog section ✍️ <br/>
-Dark / light theme toggle 🌗 <br/>
-More animations / 3D effects 🎨 <br/>
+---
 
-
-If you like this project, don’t forget to ⭐ the repo!
-
+⭐ **Support** --
+If you like this project, don’t forget to give it a star! ⭐
