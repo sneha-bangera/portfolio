@@ -23,12 +23,6 @@ const Contact = () => {
       url: 'https://linkedin.com/in/sneha-bangera-6ba99b2b5',
       handle: '/in/sneha-bangera',
     },
-    // {
-    //   name: 'Twitter',
-    //   icon: Twitter,
-    //   url: 'https://twitter.com/yourusername',
-    //   handle: '@yourusername',
-    // },
   ];
 
   return (

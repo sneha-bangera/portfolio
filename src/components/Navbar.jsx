@@ -45,7 +45,6 @@ const Navbar = () => {
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
         <div className="font-mono font-bold text-xl">{'{sneha}'}</div>
 
-        {/* Desktop Nav */}
         <ul className="hidden md:flex space-x-8">
           {navItems.map((item) => (
             <li key={item.id}>
@@ -61,7 +60,6 @@ const Navbar = () => {
           ))}
         </ul>
 
-        {/* Hamburger Button */}
         <div className="md:hidden">
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -72,7 +70,6 @@ const Navbar = () => {
         </div>
       </div>
 
-      {/* Mobile Menu */}
       {isMobileMenuOpen && (
         <ul className="md:hidden bg-background border-t border-border px-4 py-2 space-y-2">
           {navItems.map((item) => (

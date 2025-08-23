@@ -14,9 +14,6 @@ const HomeSection = () => {
     <section id="home" className="min-h-screen flex items-center justify-center relative text-white">
       <div className="container mx-auto px-4 text-center">
         <div className="max-w-4xl mx-auto">
-          {/* <h1 className="text-5xl sm:text-6xl md:text-8xl mb-6 pixel-glow title-font">
-            Hey, I'm Sneha
-          </h1> */}
           <ShinyText text="Hey, I'm Sneha!" disabled={false} speed={3} className='custom-class' />
           <div className="text-base sm:text-lg md:text-xl mb-8 font-mono">
             <TypeAnimation
@@ -38,7 +35,7 @@ const HomeSection = () => {
           </div>
 
           <p className="text-base sm:text-lg md:text-xl mb-12 font-mono text-muted-foreground max-w-2xl mx-auto text-gray-300">
-            Turning ideas into interactive web experiences. <br />I code, create, and build with precision and creativity.
+            Turning ideas into interactive web experiences. <br />I code, create, and build with creativity.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -51,7 +48,7 @@ const HomeSection = () => {
           </div>
         </div>
 
-        {/* Floating Decorative Elements */}
+
         <div className="absolute top-20 left-6 sm:left-10 text-primary animate-pulse">{'{'}</div>
         <div className="absolute top-40 right-6 sm:right-20 text-secondary animate-pulse">{'}'}</div>
         <div className="absolute bottom-20 left-6 sm:left-20 text-accent animate-pulse">{'</>'}</div>

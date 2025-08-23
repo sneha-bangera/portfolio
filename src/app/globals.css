@@ -2,8 +2,7 @@
 
 body{
   cursor: none;
-  font-family: var(--font-minecraft);
-  background-color: #0F172A; /* Replace with your --tw-color-background if using custom Tailwind colors */
+  background-color: #0F172A; 
 }
 
 .title-font{
@@ -11,7 +10,7 @@ body{
   font-style: italic;
 }
 
-/* navbar */
+
 .nav-pixel {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   border-bottom-width: 2px;
@@ -21,7 +20,7 @@ body{
   transition-duration: 300ms;
 }
 .nav-pixel:hover {
-  border-color: white; /* Replace this with your --tw-color-primary if using custom Tailwind colors */
+  border-color: white; 
 }
 
 
@@ -41,20 +40,8 @@ body{
   color: #d1d5dc;
   border: 1px solid #334155;
   text-align: center;
-  animation: fadeInUp 0.5s ease-in-out both;
 }
 
-/* Optional animation */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
 
 
 /* btn n card */
@@ -72,9 +59,11 @@ body{
   transition-property: all;
   transition-duration: 200ms;
   cursor: pointer;
+  box-shadow: 4px 4px 0px 0px rgba(255, 255, 255, 0.75);
 }
 .btn-pixel:hover {
-  box-shadow: 4px 4px 0px 0px white;
+  box-shadow: 0px 0px 0px 0px white;
+  transform: translateX(0.25rem) translateY(0.25rem);
 }
 
 .card-pixel {
@@ -82,19 +71,18 @@ body{
   border-width: 1px;
   border-color: hsl(var(--border));
   background-color: hsl(var(--card));
-  padding: 1.5rem; /* p-6 */
+  padding: 1.5rem; 
   transition-property: all;
   transition-duration: 300ms;
+  box-shadow: 4px 4px 0px 0px rgba(255, 255, 255, 0.75);
 }
-
 .card-pixel:hover {
   border-color: hsl(var(--primary));
-  box-shadow: 4px 4px 0px 0px white;
-  transform: translateX(-0.25rem) translateY(-0.25rem);
+  box-shadow: 0px 0px 0px 0px white;
+  transform: translateX(0.25rem) translateY(0.25rem);
 }
 
 
-/* hero_text */
 .shiny-text {
   color: #f7f7f7a6; 
   background: linear-gradient(
@@ -110,9 +98,7 @@ body{
   animation: shine 5s linear infinite;
   font-family: var(--font-ms-madi);
   font-size: 100px;
-  /* font-style: italic; */
 }
-
 @keyframes shine {
   0% {
     background-position: 100%;
