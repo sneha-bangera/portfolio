@@ -28,6 +28,9 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "sneha | portfolio",
   description: "my personal portfolio website",
+  icons: {
+    icon: "/favicon.ico", 
+  },
 };
 
 export default function RootLayout({ children }) {
