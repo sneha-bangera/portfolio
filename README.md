@@ -1,21 +1,30 @@
-PERSONAL PORTFOLIO
+# Personal Portfolio
 
-A modern and responsive portfolio website built with Next.js / React (replace with your stack).
-Showcases my skills, projects, and ways to connect with me.
+A modern and responsive **portfolio website** built with **Next.js** & **Tailwind CSS**.  
+Showcases my skills, projects, and ways to connect with me.  
 
-Live Demo: https://portfolio-chi-nine-73.vercel.app/
+👉 **[Live Demo](https://portfolio-chi-nine-73.vercel.app/)**  
 
-PREVIEW
-![HomePage](./public/home_ss.png)
+---
 
+## 📸 Preview  
 
-TECH STACK
-Frontend: Next.js, Tailwind CSS
-Hosting: Vercel
+![HomePage](./public/home_ss.png)  
 
+---
 
-Getting Started
-Clone the repo and run locally:
+## 🛠 Tech Stack  
+
+- **Frontend:** [Next.js](https://nextjs.org/) | [Tailwind CSS](https://tailwindcss.com/)  
+- **Hosting:** [Vercel](https://vercel.com/)  
+
+---
+
+## ⚡ Getting Started  
+
+Clone the repository and run locally:
+
+```bash
 # Clone repository
 git clone https://github.com/your-username/your-repo-name.git
 
@@ -27,14 +36,9 @@ npm install
 
 # Run development server
 npm run dev
+```
 
+---
 
-📌 To-Do / Future Improvements
-
-Add blog section ✍️
-Dark / light theme toggle 🌗
-More animations / 3D effects 🎨
-
-
-If you like this project, don’t forget to ⭐ the repo!
-
+⭐ **Support** --
+If you like this project, don’t forget to give it a star! ⭐
