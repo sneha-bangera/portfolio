@@ -1,4 +1,4 @@
-PERSONAL PORTFOLIO
+#PERSONAL PORTFOLIO
 
 A modern and responsive portfolio website built with Next.js / React (replace with your stack).
 Showcases my skills, projects, and ways to connect with me.
@@ -16,16 +16,17 @@ Hosting: Vercel
 
 Getting Started
 Clone the repo and run locally:
-# Clone repository
+
+Clone repository
 git clone https://github.com/your-username/your-repo-name.git
 
-# Go inside project
+Go inside project
 cd your-repo-name
 
-# Install dependencies
+Install dependencies
 npm install
 
-# Run development server
+Run development server
 npm run dev
 
 
